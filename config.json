@@ -9,8 +9,8 @@
     ],
     "authors": [
         {
-            "name": "Andy Martin",
-            "email": "andy123@stanford.edu",
+            "name": "Ihab Zeedia",
+            "email": "ihabz@stanford.edu",
             "institution": "Stanford University"
         },
         {
@@ -18,7 +18,7 @@
             "email": "yasukawa@stanford.edu",
             "institution": "Stanford University"
         },
-      {
+        {
             "name": "Irvin Szeto",
             "email": "irvins@stanford.edu",
             "institution": "Stanford University"
@@ -45,7 +45,7 @@
         {
             "key": "biocatalyst-api-token",
             "name": "<b>This is the specific API token to be used by BioCatalyst.  This is a shared secret and should be kept secure.",
-            "type": "text",
+            "type": "password",
             "required": true
         },
         {
