@@ -63,7 +63,7 @@ if (empty($module->getSystemSetting("biocatalyst-api-token"))) {
         The following parameters are valid in the body of the POST
     </p>
     <pre>
-    token:       <?php echo $module->getSystemSetting("biocatalyst-api-token"); ?> (this token is a shared secret and can only be reset by Super Users)
+    token:       [configured shared secret - view/rotate in External Modules configuration] (this token is a shared secret and can only be reset by Super Users)
     request:     users | reports | columns
     user:        SUNETID (e.g. jdoe)
     project_id:  (optional) REDCap Project ID (e.g. 12345)
@@ -86,6 +86,6 @@ if (empty($module->getSystemSetting("biocatalyst-api-token"))) {
     if (empty($ip_filters)) {
         echo "<div class='alert alert-danger'>No IP Filters are defined.  This is strongly suggested for improved security.</div>";
     } else {
-        echo "<pre>" . implode("\n", $ip_filters) . "</pre>";
+        echo "<pre>" . htmlspecialchars(implode("\n", $ip_filters), ENT_QUOTES, 'UTF-8') . "</pre>";
     }
 ?>
